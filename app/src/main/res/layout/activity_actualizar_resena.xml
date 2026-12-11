@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/md_theme_surface">
+
+    <RelativeLayout
+        android:id="@+id/cabecera_edicion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:background="@color/md_theme_surfaceContainerLow"
+        android:paddingHorizontal="8dp"
+        android:paddingVertical="4dp">
+
+        <androidx.appcompat.widget.AppCompatImageButton
+            android:id="@+id/volver"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/volver"
+            app:srcCompat="@drawable/ic_atras"
+            app:tint="@color/md_theme_onSurface" />
+
+        <TextView
+            style="@style/Texto.Titulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_toEndOf="@id/volver"
+            android:accessibilityHeading="true"
+            android:text="@string/editar_resena" />
+    </RelativeLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/cabecera_edicion"
+        android:layout_alignParentBottom="true">
+
+        <include
+            android:id="@+id/formulario"
+            layout="@layout/formulario_resena" />
+    </ScrollView>
+</RelativeLayout>

@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/titulo"
+        android:labelFor="@id/titulo"
+        style="@style/Texto.Etiqueta" />
+
+    <EditText
+        style="@style/Control.Cave"
+        android:layout_marginTop="6dp"
+        android:id="@+id/titulo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="textCapSentences"
+        android:maxLength="120"
+        android:singleLine="true" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/categoria"
+        android:labelFor="@id/categoria"
+        style="@style/Texto.Etiqueta" />
+
+    <androidx.appcompat.widget.AppCompatSpinner
+        android:id="@+id/categoria"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:spinnerMode="dropdown" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/calificacion"
+        android:labelFor="@id/calificacion"
+        style="@style/Texto.Etiqueta" />
+
+    <RatingBar
+        android:id="@+id/calificacion"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:numStars="5"
+        android:rating="3"
+        android:stepSize="1" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/comentario"
+        android:labelFor="@id/comentario"
+        style="@style/Texto.Etiqueta" />
+
+    <EditText
+        style="@style/Control.Cave"
+        android:layout_marginTop="6dp"
+        android:id="@+id/comentario"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="textCapSentences|textMultiLine"
+        android:gravity="top|start"
+        android:minLines="4"
+        android:maxLength="2000" />
+
+    <ImageView
+        android:id="@+id/imagenPrevia"
+        android:layout_width="match_parent"
+        android:layout_height="160dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/fondo_control_cave"
+        android:clipToOutline="true"
+        android:contentDescription="@string/imagen_previa"
+        android:scaleType="fitCenter"
+        android:visibility="gone" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/elegirImagen"
+        style="@style/Widget.Material3.Button.OutlinedButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="@string/elegir_imagen"
+        app:icon="@drawable/ic_cave_image" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/quitarImagen"
+        style="@style/Widget.Material3.Button.TextButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/quitar_imagen"
+        android:visibility="gone" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/guardar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/guardar" />
+</LinearLayout>

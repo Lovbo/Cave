@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cave</string>
+    <string name="mas_opciones">Más opciones</string>
+    <string name="resenas">Reseñas</string>
+    <string name="agregar">Agregar</string>
+    <string name="nosotros">Nosotros</string>
+    <string name="nueva_resena">Nueva reseña</string>
+    <string name="editar_resena">Editar reseña</string>
+    <string name="buscar_titulo">Buscar por título</string>
+    <string name="categoria">Categoría</string>
+    <string name="todas_categorias">Todas las categorías</string>
+    <string name="videojuego">Videojuegos</string>
+    <string name="anime">Anime</string>
+    <string name="comic">Cómics</string>
+    <string name="sin_resenas">Todavía no hay reseñas. Agrega la primera.</string>
+    <string name="sin_resultados">No hay reseñas que coincidan con los filtros.</string>
+    <string name="titulo">Título</string>
+    <string name="calificacion">Calificación</string>
+    <string name="calificacion_valor">★ %1$d de 5</string>
+    <string name="comentario">Tu reseña</string>
+    <string name="opciones_resena">Opciones para %1$s</string>
+    <string name="editar">Editar</string>
+    <string name="eliminar">Eliminar</string>
+    <string name="eliminar_resena">Eliminar reseña</string>
+    <string name="confirmar_eliminar">¿Quieres eliminar la reseña de «%1$s» de forma permanente?</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="volver">Volver</string>
+    <string name="guardar">Guardar reseña</string>
+    <string name="titulo_requerido">Escribe el título.</string>
+    <string name="comentario_requerido">Escribe tu reseña.</string>
+    <string name="calificacion_requerida">Selecciona entre 1 y 5 estrellas.</string>
+    <string name="resena_guardada">Reseña guardada.</string>
+    <string name="error_operacion">No se pudo completar la operación.</string>
+    <string name="descripcion_proyecto">Proyecto final escolar. Cave es un diario personal para calificar y reseñar videojuegos, anime y cómics.</string>
+    <string name="integrantes">Integrantes</string>
+    <string name="integrante_marco">Marco Antonio Ortiz Sanchez</string>
+    <string name="integrante_sergio">Sergio Yahir Ambrocio Sixtos</string>
+    <string name="integrante_alan">Alan Jaramillo Piñon</string>
+    <string name="elegir_imagen">Agregar imagen</string>
+    <string name="cambiar_imagen">Cambiar imagen</string>
+    <string name="quitar_imagen">Quitar imagen</string>
+    <string name="imagen_previa">Vista previa de la imagen</string>
+    <string name="imagen_de_resena">Imagen de %1$s</string>
+    <string name="error_imagen">No se pudo cargar la imagen. Elige otra.</string>
+    <string name="cave_generos">Videojuegos · Anime · Cómics</string>
+</resources>

@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:focusableInTouchMode="true">
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cabecera_resenas"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="10dp"
+        app:cardBackgroundColor="@color/cave_fondo_cabecera"
+        app:cardCornerRadius="20dp"
+        app:strokeWidth="0dp">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="20dp"
+            android:paddingVertical="14dp">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_toStartOf="@id/icono_cave"
+                android:layout_marginEnd="12dp"
+                android:layout_centerVertical="true">
+
+                <TextView
+                    android:id="@+id/nombre_cave"
+                    style="@style/Texto.Marca"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:accessibilityHeading="true"
+                    android:text="@string/app_name" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/nombre_cave"
+                    android:text="@string/cave_generos"
+                    android:textColor="@color/cave_secundario_cabecera"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+            </RelativeLayout>
+
+            <ImageView
+                android:id="@+id/icono_cave"
+                android:layout_width="52dp"
+                android:layout_height="52dp"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:importantForAccessibility="no"
+                android:src="@mipmap/cavey_round" />
+        </RelativeLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <RelativeLayout
+        android:id="@+id/acciones_resenas"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/cabecera_resenas"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="8dp">
+
+        <TextView
+            style="@style/Texto.Titulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_toStartOf="@id/agregar"
+            android:layout_marginEnd="8dp"
+            android:accessibilityHeading="true"
+            android:text="@string/resenas" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/agregar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:text="@string/nueva_resena"
+            app:icon="@drawable/ic_cave_add"
+            app:iconPadding="4dp"
+            app:iconSize="18dp" />
+    </RelativeLayout>
+
+    <EditText
+        android:id="@+id/buscar"
+        style="@style/Control.Cave"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/acciones_resenas"
+        android:layout_marginHorizontal="16dp"
+        android:drawableStart="@drawable/ic_cave_search"
+        android:drawablePadding="10dp"
+        android:drawableTint="@color/md_theme_onSurfaceVariant"
+        android:hint="@string/buscar_titulo"
+        android:inputType="text"
+        android:maxLength="120"
+        android:singleLine="true" />
+
+    <androidx.appcompat.widget.AppCompatSpinner
+        android:id="@+id/filtroCategoria"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/buscar"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="4dp"
+        android:contentDescription="@string/categoria"
+        android:minHeight="48dp"
+        android:spinnerMode="dropdown" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/filtroCategoria"
+        android:layout_alignParentBottom="true">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recycler"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:paddingHorizontal="16dp"
+            android:paddingVertical="8dp" />
+
+        <TextView
+            android:id="@+id/vacio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:drawableTop="@drawable/ic_cave_comic"
+            android:drawablePadding="12dp"
+            android:drawableTint="@color/md_theme_primary"
+            android:gravity="center"
+            android:padding="28dp"
+            android:textColor="@color/md_theme_onSurfaceVariant" />
+    </FrameLayout>
+</RelativeLayout>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/nav_resenas"
+        android:icon="@drawable/ic_cave_comic"
+        android:title="@string/resenas" />
+
+    <item
+        android:id="@+id/nav_agregar"
+        android:icon="@drawable/ic_cave_add"
+        android:title="@string/agregar" />
+
+    <item
+        android:id="@+id/nav_nosotros"
+        android:icon="@drawable/ic_cave_team"
+        android:title="@string/nosotros" />
+</menu>

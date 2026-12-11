@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    app:cardBackgroundColor="@color/md_theme_surfaceContainerLow"
+    app:cardCornerRadius="16dp"
+    app:strokeColor="@color/md_theme_outlineVariant">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <View
+            android:id="@+id/acentoCategoria"
+            android:layout_width="match_parent"
+            android:layout_height="4dp" />
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/acentoCategoria"
+            android:paddingHorizontal="16dp"
+            android:paddingTop="8dp"
+            android:paddingBottom="16dp">
+
+            <RelativeLayout
+                android:id="@+id/encabezado_tarjeta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentStart="true"
+                    android:layout_centerVertical="true"
+                    android:layout_toStartOf="@id/opciones">
+
+                    <TextView
+                        android:id="@+id/categoria"
+                        style="@style/Texto.Insignia"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:ellipsize="end"
+                        android:maxLines="2" />
+                </FrameLayout>
+
+                <androidx.appcompat.widget.AppCompatImageButton
+                    android:id="@+id/opciones"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="@string/mas_opciones"
+                    app:srcCompat="@drawable/ic_menu"
+                    app:tint="@color/md_theme_onSurfaceVariant" />
+            </RelativeLayout>
+
+            <TextView
+                android:id="@+id/titulo"
+                style="@style/Texto.Titulo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/encabezado_tarjeta"
+                android:accessibilityHeading="true" />
+
+            <TextView
+                android:id="@+id/calificacion"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/titulo"
+                android:layout_marginTop="2dp"
+                android:textColor="@color/md_theme_primary"
+                android:textStyle="bold" />
+
+            <ImageView
+                android:id="@+id/imagen"
+                android:layout_width="match_parent"
+                android:layout_height="176dp"
+                android:layout_below="@id/calificacion"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/fondo_control_cave"
+                android:clipToOutline="true"
+                android:scaleType="fitCenter"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/comentario"
+                style="@style/Texto.Cuerpo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/imagen"
+                android:layout_marginTop="10dp" />
+        </RelativeLayout>
+    </RelativeLayout>
+</com.google.android.material.card.MaterialCardView>

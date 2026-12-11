@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="20dp">
+
+        <ImageView
+            android:id="@+id/icono_equipo"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/fondo_insignia_cave"
+            android:backgroundTint="@color/md_theme_secondaryContainer"
+            android:importantForAccessibility="no"
+            android:padding="14dp"
+            android:src="@drawable/ic_cave_team"
+            app:tint="@color/md_theme_onSecondaryContainer" />
+
+        <TextView
+            android:id="@+id/titulo_nosotros"
+            android:layout_below="@id/icono_equipo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/nosotros"
+            style="@style/Texto.Titulo"
+            android:accessibilityHeading="true" />
+
+        <TextView
+            android:id="@+id/descripcion_equipo"
+            android:layout_below="@id/titulo_nosotros"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/descripcion_proyecto"
+            android:layout_marginTop="8dp"
+            android:textColor="@color/md_theme_onSurfaceVariant"
+            android:textSize="16sp" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_below="@id/descripcion_equipo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            app:cardBackgroundColor="@color/md_theme_surfaceContainerLow"
+            app:cardCornerRadius="16dp"
+            app:strokeColor="@color/md_theme_outlineVariant">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="16dp">
+
+                <TextView
+                    android:id="@+id/titulo_integrantes"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/integrantes"
+                    style="@style/Texto.Titulo"
+                    android:accessibilityHeading="true" />
+
+                <TextView
+                    android:id="@+id/integrante_marco"
+                    android:layout_below="@id/titulo_integrantes"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/integrante_marco"
+                    android:layout_marginTop="12dp"
+                    android:textColor="@color/md_theme_onSurface"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:id="@+id/integrante_sergio"
+                    android:layout_below="@id/integrante_marco"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/integrante_sergio"
+                    android:layout_marginTop="12dp"
+                    android:textColor="@color/md_theme_onSurface"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:layout_below="@id/integrante_sergio"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/integrante_alan"
+                    android:layout_marginTop="12dp"
+                    android:textColor="@color/md_theme_onSurface"
+                    android:textSize="16sp" />
+            </RelativeLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </RelativeLayout>
+</ScrollView>

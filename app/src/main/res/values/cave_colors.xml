@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cave_fondo_cabecera">#221626</color>
+    <color name="cave_texto_cabecera">#FFF6FC</color>
+    <color name="cave_secundario_cabecera">#F7D9EE</color>
+</resources>
